@@ -1,3 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  =====================================================
+    JambStudy Card – App String Resources
+    Mirrors Android res/values/strings.xml convention
+  =====================================================
+-->
 <resources>
-    <string name="app_name">personaltimetablestudycard</string>
+
+    <!-- ── App Identity ── -->
+    <string name="app_name">JambStudy Card</string>
+    <string name="app_tagline">Plan. Study. Conquer.</string>
+
+    <!-- ── Greetings ── -->
+    <string name="greeting_morning">Good Morning</string>
+    <string name="greeting_afternoon">Good Afternoon</string>
+    <string name="greeting_evening">Good Evening</string>
+
+    <!-- ── Home Screen ── -->
+    <string name="home_stats_timetables">Timetables</string>
+    <string name="home_stats_slots">Total Slots</string>
+    <string name="home_stats_members">Members</string>
+    <string name="home_create_btn">＋  Create New Timetable</string>
+    <string name="home_section_title">My Timetables</string>
+
+    <!-- ── Empty States ── -->
+    <string name="empty_timetables_title">No timetables yet.</string>
+    <string name="empty_timetables_sub">Tap the button above to create one!</string>
+    <string name="empty_slots">No slots yet. Tap + Add to begin.</string>
+    <string name="empty_members">No members yet. Tap + Add.</string>
+
+    <!-- ── Create Timetable ── -->
+    <string name="create_nav_title">New Timetable</string>
+    <string name="create_label">Timetable Name</string>
+    <string name="create_placeholder">e.g. JAMB 2025 Study Plan</string>
+    <string name="create_submit_btn">Create Timetable</string>
+
+    <!-- ── Detail – Progress ── -->
+    <string name="progress_title">Today\'s Progress</string>
+    <string name="progress_sub_completed">completed</string>
+
+    <!-- ── Detail – Members ── -->
+    <string name="members_section_title">👥 Members</string>
+    <string name="members_add_btn">+ Add</string>
+    <string name="members_cancel_btn">Cancel</string>
+    <string name="members_input_name">Full Name</string>
+    <string name="members_input_email">Email</string>
+    <string name="members_submit_btn">Add Member</string>
+
+    <!-- ── Detail – Schedule ── -->
+    <string name="schedule_section_title">📅 Schedule</string>
+    <string name="schedule_add_btn">+ Add</string>
+    <string name="schedule_cancel_btn">Cancel</string>
+    <string name="schedule_input_course">Course Name (e.g. English)</string>
+    <string name="schedule_label_day">Day</string>
+    <string name="schedule_label_start">Start Time</string>
+    <string name="schedule_label_end">End Time</string>
+    <string name="schedule_submit_btn">Add to Schedule</string>
+
+    <!-- ── Navigation ── -->
+    <string name="nav_back">← Back</string>
+
+    <!-- ── Alerts / Validation ── -->
+    <string name="alert_title_required">Title Required</string>
+    <string name="alert_title_required_msg">Please enter a timetable name.</string>
+    <string name="alert_course_required">Course Name</string>
+    <string name="alert_course_required_msg">Please enter a course name.</string>
+    <string name="alert_invalid_time">Invalid Time</string>
+    <string name="alert_invalid_time_msg">End time must be after start time.</string>
+    <string name="alert_member_fields">Fill All Fields</string>
+    <string name="alert_member_fields_msg">Please enter both name and email.</string>
+    <string name="alert_member_duplicate">Already Added</string>
+    <string name="alert_member_duplicate_msg">A member with this email already exists.</string>
+    <string name="alert_delete_confirm">Delete Timetable</string>
+    <string name="alert_delete_confirm_msg">Are you sure you want to delete this timetable?</string>
+    <string name="alert_btn_cancel">Cancel</string>
+    <string name="alert_btn_delete">Delete</string>
+
+    <!-- ── AsyncStorage Keys ── -->
+    <string name="storage_key_timetables">jamb_study_timetables</string>
+    <string name="storage_key_active">jamb_study_active_timetable</string>
+
+    <!-- ── Days of Week ── -->
+    <string-array name="days_of_week">
+        <item>Monday</item>
+        <item>Tuesday</item>
+        <item>Wednesday</item>
+        <item>Thursday</item>
+        <item>Friday</item>
+        <item>Saturday</item>
+        <item>Sunday</item>
+    </string-array>
+
 </resources>
